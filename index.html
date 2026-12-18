@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#131F24">
+<title>בדיקת היתכנות</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>בדיקת היתכנות</h1>
+<p>מידע מדומה בלבד. לא להזין תוכן אישי או קוד אמיתי.</p>
+
+<section><h2>1 · המכשיר</h2>
+<button id="env">בדיקת המכשיר</button>
+<ul data-for="env"></ul></section>
+
+<section><h2>2 · הצפנה וקוד שחזור</h2>
+<label for="text">טקסט דמה</label><textarea id="text" rows="2">טקסט דמה פרטי 🌿</textarea>
+<button id="create">להצפין וליצור קוד</button>
+<p id="code" aria-live="polite"></p>
+<label for="recIn">הקלדת הקוד, כאילו במכשיר חדש</label><input id="recIn" autocomplete="off" autocapitalize="characters" spellcheck="false">
+<button id="recover" class="alt">לשחזר עם הקוד</button>
+<ul data-for="vault"></ul></section>
+
+<section><h2>3 · טביעת אצבע</h2>
+<p>המכשיר ישמור מפתח כניסה בשם ״בדיקה״. אפשר למחוק אותו בסוף ממנהל הסיסמאות.</p>
+<button id="bioSet">להגדיר</button>
+<button id="bioOpen" class="alt">לפתוח</button>
+<ul data-for="bio"></ul></section>
+
+<section><h2>4 · קוד אישי כחלופה</h2>
+<label for="pin">קוד דמה, לפחות 6 תווים</label><input id="pin" type="password" autocomplete="off">
+<button id="pinSet">להגדיר</button>
+<button id="pinOpen" class="alt">לפתוח</button>
+<ul data-for="pin"></ul></section>
+
+<section><h2>5 · ללא רשת</h2>
+<p>להפעיל מצב טיסה, לוודא שגם ה־Wi-Fi כבוי ולפתוח את הדף מחדש. אז ללחוץ כאן, ולנסות שוב פתיחה בטביעת אצבע או בקוד.</p>
+<button id="offline">בדיקה ללא רשת</button>
+<ul data-for="offline"></ul></section>
+
+<section><h2>6 · התראה מקומית</h2>
+<p>בודקת הרשאה ותצוגה בלבד. זו אינה הודעת Push מהשרת.</p>
+<button id="notify">להציג התראה</button>
+<ul data-for="notify"></ul></section>
+
+<section><h2>7 · סיום</h2>
+<p>התוצאות כוללות את סוג הדפדפן ותוצאות הבדיקות, בלי הטקסט או הקודים.</p>
+<button id="send">להעתיק את התוצאות</button>
+<button id="reset" class="alt">לנקות את נתוני הבדיקה</button>
+<ul data-for="send"></ul></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
